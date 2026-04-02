@@ -1,3 +1,6 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19390351.svg)](https://doi.org/10.5281/zenodo.19390351)
+
+
 # MCR-ALS for Solid-State NMR Spectroscopy Data
 
 This repository contains an R implementation of **Multivariate Curve Resolution – Alternating Least Squares (MCR-ALS)** applied to solid-state NMR data.  The script resolves a series of mixture spectra into pure-component spectra and their corresponding concentration (kinetic) profiles, enabling quantitative tracking of solid-state transformations such as polymorphic conversions or crystallisation processes.
